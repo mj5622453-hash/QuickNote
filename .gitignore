@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+notes.db
+config.json
+build/
+dist/
+release/
+*.spec
+docs/agents/
+_scratch/
+*_check_status.ps1
+*_execute_cleanup.ps1
+*_scan*.ps1
+

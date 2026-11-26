@@ -1,0 +1,6 @@
+pynput>=1.7.6
+pywin32>=306
+pystray>=0.19.2
+Pillow>=10.0.0
+# 图片取字（Ctrl+Alt+A）。装上识别更准；不装会退回 Windows 自带 OCR。
+rapidocr-onnxruntime>=1.3.0
